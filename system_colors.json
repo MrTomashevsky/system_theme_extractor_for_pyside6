@@ -1,0 +1,220 @@
+{
+  "generated": "2025-11-16T19:39:54.771820",
+  "system_theme": {
+    "window_background": "#12181a",
+    "window_text": "#f3e4d1",
+    "button_background": "#1b2427",
+    "button_text": "#f3f0ea"
+  },
+  "colors": {
+    "Window": {
+      "name": "Window",
+      "hex": "#12181a",
+      "rgb": "rgb(18, 24, 26)",
+      "rgba": "rgba(18, 24, 26, 255)",
+      "red": 18,
+      "green": 24,
+      "blue": 26,
+      "alpha": 255,
+      "description": "Фон окон"
+    },
+    "WindowText": {
+      "name": "WindowText",
+      "hex": "#f3e4d1",
+      "rgb": "rgb(243, 228, 209)",
+      "rgba": "rgba(243, 228, 209, 255)",
+      "red": 243,
+      "green": 228,
+      "blue": 209,
+      "alpha": 255,
+      "description": "Текст окон"
+    },
+    "Base": {
+      "name": "Base",
+      "hex": "#0b0f10",
+      "rgb": "rgb(11, 15, 16)",
+      "rgba": "rgba(11, 15, 16, 255)",
+      "red": 11,
+      "green": 15,
+      "blue": 16,
+      "alpha": 255,
+      "description": "Фон текстовых элементов"
+    },
+    "AlternateBase": {
+      "name": "AlternateBase",
+      "hex": "#181a1b",
+      "rgb": "rgb(24, 26, 27)",
+      "rgba": "rgba(24, 26, 27, 255)",
+      "red": 24,
+      "green": 26,
+      "blue": 27,
+      "alpha": 255,
+      "description": "Альтернативный фон"
+    },
+    "ToolTipBase": {
+      "name": "ToolTipBase",
+      "hex": "#0e1218",
+      "rgb": "rgb(14, 18, 24)",
+      "rgba": "rgba(14, 18, 24, 255)",
+      "red": 14,
+      "green": 18,
+      "blue": 24,
+      "alpha": 255,
+      "description": "Фон подсказок"
+    },
+    "ToolTipText": {
+      "name": "ToolTipText",
+      "hex": "#f3e4d1",
+      "rgb": "rgb(243, 228, 209)",
+      "rgba": "rgba(243, 228, 209, 255)",
+      "red": 243,
+      "green": 228,
+      "blue": 209,
+      "alpha": 255,
+      "description": "Текст подсказок"
+    },
+    "Text": {
+      "name": "Text",
+      "hex": "#e6d0b3",
+      "rgb": "rgb(230, 208, 179)",
+      "rgba": "rgba(230, 208, 179, 255)",
+      "red": 230,
+      "green": 208,
+      "blue": 179,
+      "alpha": 255,
+      "description": "Основной текст"
+    },
+    "Button": {
+      "name": "Button",
+      "hex": "#1b2427",
+      "rgb": "rgb(27, 36, 39)",
+      "rgba": "rgba(27, 36, 39, 255)",
+      "red": 27,
+      "green": 36,
+      "blue": 39,
+      "alpha": 255,
+      "description": "Фон кнопок"
+    },
+    "ButtonText": {
+      "name": "ButtonText",
+      "hex": "#f3f0ea",
+      "rgb": "rgb(243, 240, 234)",
+      "rgba": "rgba(243, 240, 234, 255)",
+      "red": 243,
+      "green": 240,
+      "blue": 234,
+      "alpha": 255,
+      "description": "Текст кнопок"
+    },
+    "BrightText": {
+      "name": "BrightText",
+      "hex": "#4b4b4b",
+      "rgb": "rgb(75, 75, 75)",
+      "rgba": "rgba(75, 75, 75, 255)",
+      "red": 75,
+      "green": 75,
+      "blue": 75,
+      "alpha": 255,
+      "description": "Яркий текст"
+    },
+    "Light": {
+      "name": "Light",
+      "hex": "#0d1213",
+      "rgb": "rgb(13, 18, 19)",
+      "rgba": "rgba(13, 18, 19, 255)",
+      "red": 13,
+      "green": 18,
+      "blue": 19,
+      "alpha": 255,
+      "description": "Светлый цвет"
+    },
+    "Midlight": {
+      "name": "Midlight",
+      "hex": "#141b1d",
+      "rgb": "rgb(20, 27, 29)",
+      "rgba": "rgba(20, 27, 29, 255)",
+      "red": 20,
+      "green": 27,
+      "blue": 29,
+      "alpha": 255,
+      "description": "Средне-светлый цвет"
+    },
+    "Dark": {
+      "name": "Dark",
+      "hex": "#36484e",
+      "rgb": "rgb(54, 72, 78)",
+      "rgba": "rgba(54, 72, 78, 255)",
+      "red": 54,
+      "green": 72,
+      "blue": 78,
+      "alpha": 255,
+      "description": "Темный цвет"
+    },
+    "Mid": {
+      "name": "Mid",
+      "hex": "#243034",
+      "rgb": "rgb(36, 48, 52)",
+      "rgba": "rgba(36, 48, 52, 255)",
+      "red": 36,
+      "green": 48,
+      "blue": 52,
+      "alpha": 255,
+      "description": "Средний цвет"
+    },
+    "Shadow": {
+      "name": "Shadow",
+      "hex": "#191919",
+      "rgb": "rgb(25, 25, 25)",
+      "rgba": "rgba(25, 25, 25, 255)",
+      "red": 25,
+      "green": 25,
+      "blue": 25,
+      "alpha": 255,
+      "description": "Тень"
+    },
+    "Highlight": {
+      "name": "Highlight",
+      "hex": "#039885",
+      "rgb": "rgb(3, 152, 133)",
+      "rgba": "rgba(3, 152, 133, 255)",
+      "red": 3,
+      "green": 152,
+      "blue": 133,
+      "alpha": 255,
+      "description": "Выделение"
+    },
+    "HighlightedText": {
+      "name": "HighlightedText",
+      "hex": "#000000",
+      "rgb": "rgb(0, 0, 0)",
+      "rgba": "rgba(0, 0, 0, 255)",
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "alpha": 255,
+      "description": "Текст выделения"
+    },
+    "Link": {
+      "name": "Link",
+      "hex": "#00d3b8",
+      "rgb": "rgb(0, 211, 184)",
+      "rgba": "rgba(0, 211, 184, 255)",
+      "red": 0,
+      "green": 211,
+      "blue": 184,
+      "alpha": 255,
+      "description": "Ссылки"
+    },
+    "LinkVisited": {
+      "name": "LinkVisited",
+      "hex": "#c088bc",
+      "rgb": "rgb(192, 136, 188)",
+      "rgba": "rgba(192, 136, 188, 255)",
+      "red": 192,
+      "green": 136,
+      "blue": 188,
+      "alpha": 255,
+      "description": "Посещенные ссылки"
+    }
+  }
+}

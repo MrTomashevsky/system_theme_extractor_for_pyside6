@@ -1,0 +1,27 @@
+
+/* Упрощенная версия системных стилей */
+QWidget {
+    background-color: #12181a;
+    color: #f3e4d1;
+    font-family: system-ui;
+}
+
+QPushButton {
+    background-color: #1b2427;
+    color: #f3f0ea;
+    border: 1px solid #36484e;
+    border-radius: 4px;
+    padding: 8px 16px;
+}
+
+QPushButton:hover {
+    background-color: #1e282b;
+}
+
+QLineEdit, QTextEdit {
+    background-color: #0b0f10;
+    color: #e6d0b3;
+    border: 1px solid #243034;
+    border-radius: 3px;
+    padding: 4px 8px;
+}
